@@ -74,6 +74,8 @@ body.ui #title{opacity:0;pointer-events:none}body.ui #title *{pointer-events:non
 @media(max-height:480px){#bag .hd{top:26px}#bag .hd h2{font-size:20px}#bag .hd span{font-size:13px}#inv{top:20vh}#stt{top:15vh;gap:5px}.sp{padding:5px 14px!important}.sp .dv{display:none}.sp .t{margin:0 0 3px;font-size:13px}.sp .t b{font-size:16px}.sp .m svg{width:20px;height:20px}#rkl{bottom:28px;font-size:11px}#rkl span{width:44px}.gr{max-height:62vh}#zi{padding:12px 18px}#zi ul{max-height:24vh}#fl{padding:6px 40px 12px}#fl .ib{width:36px;height:36px}#fl button{font-size:11px;min-width:50px}#wm .ti{padding:10px 60px 6px}#wm .ti span{display:none}.pn{scale:.72}
 .touch #mapbox,.touch #mapring{width:104px}.touch #mapring{height:104px}.touch #menu{position:absolute;right:112px;top:0;width:auto;margin:0}.touch #mapbox small,.touch #clk{display:none}.touch #mapbox p{font-size:13px}.touch #skills{right:214px;bottom:16px}.touch #trk{top:96px;width:200px;font-size:12px}.touch #trk .q:nth-of-type(n+3),.touch #trk small{display:none}.touch #hint{bottom:86px}.touch #gd{top:58px}.touch #tb{bottom:12px;gap:5px}.touch #stick{bottom:14px}.touch #log{bottom:auto;top:190px}}
 #fpsv{font:600 12px Sarabun!important;color:#b8e0a8!important}
+#title #ver{position:absolute;left:50%;transform:translateX(-50%);bottom:14px;font-size:13px;color:#f0e2bf;text-shadow:0 1px 3px #000;z-index:3;display:block}
+#rescue{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:8px;padding:20px;text-align:center;background:#07090ff0}#rescue b{font:400 24px Chonburi,Sarabun,serif;color:var(--gold2)}#rescue p{margin:0 0 8px;max-width:440px}#rescue small{margin-top:14px;max-width:560px;color:#9a917c;font-size:12px;word-break:break-word;user-select:text;-webkit-user-select:text}
 /* คำแนะนำปุ่ม: ทีละข้อ ชิดซ้าย ไม่บังตัวละคร */
 #tips{left:26px;top:150px;bottom:auto;transform:none;width:auto;max-width:300px;justify-content:flex-start}#tips div{font-size:15px;padding:5px 12px 5px 6px;background:#0c1220c4}
 /* จอสัมผัส: วางใหม่ไม่ให้ปุ่มซ้อนกันทั้งแนวนอนและแนวตั้ง */
@@ -152,7 +154,7 @@ kbd{background:#0b0d12;border:1px solid var(--line);border-radius:3px;padding:1p
 #cfg .ac{grid-column:1/-1;display:flex;justify-content:flex-end;gap:16px;border-top:1px solid #8c6c3480;padding-top:min(2vh,18px)}#cfg .ac button{min-width:130px;font-size:17px}
 @media(max-width:900px),(max-height:480px){#cfg{grid-template-columns:1fr;padding:40px 26px 36px}#cfg .cd{display:none}.rw{min-height:52px;padding:4px 12px}.rw .ar{grid-template-columns:38px 1fr 38px;width:56%}#cfg h2{font-size:24px}#cfg .tb{overflow-x:auto;scrollbar-width:none;gap:6px}}
 </style>
-<div id="title" hidden>
+<div id="title" hidden><small id="ver">รุ่น 1.14.2</small>
 <i class="vn a"></i><i class="vn b"></i><div class="frame s"><i></i><i></i><i></i><i></i><u></u></div>
 <h1 class="lg" aria-label="Sakdina: Rise of Ayutthaya"></h1>
 <nav id="mm" aria-label="เมนูหลัก"><button id="cont" hidden>เล่นต่อ<small></small></button><button id="mnew">เริ่มเกมใหม่</button><button id="imp">โหลดเกมจากไฟล์</button><button id="mset">ตั้งค่า</button><button id="quit" hidden>ออกจากเกม</button></nav>
@@ -161,6 +163,6 @@ kbd{background:#0b0d12;border:1px solid var(--line);border-radius:3px;padding:1p
 </div>
 <div id="ld"><div class="frame s"><i></i><i></i><i></i><i></i><u></u></div><div class="lg"></div><div class="ft"><div><span>กำลังเปิดเกม</span><b class="num">0%</b></div><div class="pb"><i></i><u></u></div><small class="num"></small></div></div>
 <div id="story" hidden></div>
-<script type="module" src="./src/main.js"></script>
+<script type="module" src="./src/main.js?v=mya8thh1"></script>
 </body>
 </html>
