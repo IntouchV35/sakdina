@@ -1,0 +1,3 @@
+three.js (MIT) https://threejs.org  |  Electron (MIT) https://electronjs.org
+Fonts: Chonburi, Sarabun (SIL Open Font License 1.1) https://fonts.google.com
+Human base meshes: Blender Studio (CC0)
